@@ -82,8 +82,8 @@ The game is a small state machine: `MENU` → `PLAYER_CUSTOMIZATION` → `LOADIN
 - [x] Character customisation: paddle colour per player, hover effects, ready up
 - [x] Loading screen with tips
 - [x] Game screen layout: scores, paddles, ball
-- [ ] Paddle movement (`W`/`S` and `↑`/`↓`)
-- [ ] Ball physics: serve, bounce off walls and paddles, speed up on hits
+- [ ] Paddle movement: `W`/`S` for player 1, `↑`/`↓` for player 2 (already shown in the loading tips)
+- [ ] Ball physics: serve with `Space`, bounce off walls and paddles, speed up on hits
 - [ ] Scoring, and a game over screen (`game_over.c` is still empty)
 - [ ] Use delta time in `update()` so the speed does not depend on the frame rate
 - [ ] Give player 2 the same nine colours as player 1 (they cycle through six today)
